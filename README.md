@@ -28,7 +28,7 @@ Currently focused on strengthening my analytical skills and building practical p
 | Road Accident Data Analysis | Power BI |
 | Online Bookstore | SQL |
 | Salary Calculator | Excel |
-| Report Card Generator | Excel |
+| Student Result System | Excel |
 | Number Guessing Game | Python |
 
 Explore my repositories for project details and implementations.
