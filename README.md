@@ -1,4 +1,4 @@
-![Nitesh GitHub Banner](./banner.png)
+![Nitesh Banner](./Nitesh%E2%80%99s%20Neon%20Data%20Analytics%20Banner.png)
 # Hi, I'm Nitesh 👋
 
 ### Aspiring Data Analyst | Power BI | SQL | Python
