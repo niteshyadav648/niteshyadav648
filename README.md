@@ -78,4 +78,4 @@ Explore my repositories for project details and implementations.
 
 ## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=niteshyadav648&theme=tokyo-night)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=niteshyadav648&theme=tokyo-night)
