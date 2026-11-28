@@ -60,3 +60,12 @@ Explore my repositories for project details and implementations.
 ---
 
 **Always learning. Always building.** 🚀
+
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=niteshyadav648&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=niteshyadav648&layout=compact&theme=tokyonight)
