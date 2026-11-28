@@ -1,3 +1,4 @@
+![Nitesh GitHub Banner](./banner.png)
 # Hi, I'm Nitesh 👋
 
 ### Aspiring Data Analyst | Power BI | SQL | Python
