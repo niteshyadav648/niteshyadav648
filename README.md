@@ -69,3 +69,13 @@ Explore my repositories for project details and implementations.
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=niteshyadav648&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=niteshyadav648&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=niteshyadav648&theme=tokyonight)
+
+## 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=niteshyadav648&theme=tokyo-night)
