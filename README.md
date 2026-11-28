@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Nitesh 👋
 
-<!--
-**niteshyadav648/niteshyadav648** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Power BI | SQL | Python
 
-Here are some ideas to get you started:
+🎓 B.Tech Student in Artificial Intelligence & Data Science (2024–2028)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Data Analytics, Business Intelligence, and solving real-world problems through data.
+
+Currently focused on strengthening my analytical skills and building practical projects using Python, SQL, Excel, and Power BI.
+
+---
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis
+- **Database:** SQL, PostgreSQL
+- **Business Intelligence:** Power BI, DAX, Power Query, Data Modeling
+- **Spreadsheet:** Microsoft Excel, Pivot Tables, VLOOKUP, XLOOKUP
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Tools |
+|---|---|
+| Netflix TV & Movies Dashboard | Power BI |
+| Road Accident Data Analysis | Power BI |
+| Online Bookstore | SQL |
+| Salary Calculator | Excel |
+| Report Card Generator | Python |
+| Number Guessing Game | Python |
+
+Explore my repositories for project details and implementations.
+
+---
+
+### 🏆 Certifications
+
+- Programming in Java – NPTEL, IIT Kharagpur (Gold Medal)
+- Joy of Computing using Python – NPTEL, IIT Madras (Silver + Elite)
+- Programming in Modern C++ – NPTEL
+
+---
+
+### 💻 Coding Profiles
+
+- [GitHub](https://github.com/niteshyadav648)
+- [LeetCode](https://leetcode.com/u/niteshydv01/)
+
+---
+
+### 🎯 Current Goals
+
+- Build real-world Data Analytics projects.
+- Improve SQL and Python problem-solving.
+- Develop professional Power BI dashboards.
+- Learn Machine Learning and Data Science.
+
+---
+
+**Always learning. Always building.** 🚀
