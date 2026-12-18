@@ -75,7 +75,7 @@ Explore my repositories for project details and implementations.
 
 ## 🔥 GitHub Contribution Streak
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=niteshyadav648&theme=tokyonight&refresh=1797612149)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=niteshyadav648&theme=tokyonight)](https://git.io/streak-stats)
 
 ## 📈 Contribution Activity
 
