@@ -1,0 +1,74 @@
+
+name: Auto Refresh GitHub Profile
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Refresh stats image URLs
+        run: |
+          python - <<'PY'
+          import re
+          import time
+          from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+
+          path = "README.md"
+
+          with open(path, "r", encoding="utf-8") as f:
+              content = f.read()
+
+          timestamp = str(int(time.time()))
+
+          domains = (
+              "github-readme-stats.vercel.app",
+              "streak-stats.demolab.com",
+              "github-readme-activity-graph",
+          )
+
+          def refresh_url(match):
+              url = match.group(0)
+              if not any(domain in url for domain in domains):
+                  return url
+
+              parts = urlsplit(url)
+              params = [
+                  (k, v) for k, v in parse_qsl(parts.query)
+                  if k != "refresh"
+              ]
+              params.append(("refresh", timestamp))
+
+              return urlunsplit((
+                  parts.scheme,
+                  parts.netloc,
+                  parts.path,
+                  urlencode(params),
+                  parts.fragment
+              ))
+
+          updated = re.sub(r'https?://[^\s)]+', refresh_url, content)
+
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(updated)
+          PY
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (
+            git commit -m "Auto refresh profile stats"
+            git push
+          )
