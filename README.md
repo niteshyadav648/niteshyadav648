@@ -41,8 +41,8 @@ Explore my repositories for project details and implementations.
 - Programming in Java – NPTEL, IIT Kharagpur (Gold Medal)
 - Joy of Computing using Python – NPTEL, IIT Madras (Silver + Elite)
 - Programming in Modern C++ – NPTEL
--cloud computing -NPTEL
--problem solving through programming in c -NPTEL
+- cloud computing -NPTEL
+- problem solving through programming in c -NPTEL
 ---
 
 ### 💻 Coding Profiles
