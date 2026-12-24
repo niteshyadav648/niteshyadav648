@@ -31,6 +31,7 @@ Currently focused on strengthening my analytical skills and building practical p
 | Salary Calculator | Excel |
 | Student Result System | Excel |
 | Number Guessing Game | Python |
+|E Commerce Sales analysis| Numpy |
 
 Explore my repositories for project details and implementations.
 
